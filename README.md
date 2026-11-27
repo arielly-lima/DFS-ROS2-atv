@@ -2,8 +2,6 @@
 
 **Parte 1: navegação autônoma e mapeamento incremental com DFS e ROS 2.**
 
-Autoria da implementação: **Arielly**.
-
 O robô explora o labirinto com busca em profundidade (DFS), constrói um mapa
 pelas oito células observadas ao redor e registra o percurso até alcançar
 o alvo. O navegador não lê os mapas CSV, não chama `/get_map` e não usa
