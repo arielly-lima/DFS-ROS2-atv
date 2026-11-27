@@ -1,0 +1,17 @@
+{
+  "inicio": "2026-11-27T11:23:49.469149-03:00",
+  "modo": "janela",
+  "mapas": [
+    {
+      "mapa": "1.csv",
+      "resultado": "alvo_alcancado",
+      "movimentos": 124,
+      "retornos": 10,
+      "visitadas": 115,
+      "conhecidas": 292,
+      "duracao_segundos": 6.367,
+      "relatorio": "outputs/validacao_ros2/sessao-20261127-112349-469149/1/execucao-20261127-112350-517801/relatorio.json"
+    }
+  ],
+  "timeout_sem_simulador": "validado"
+}

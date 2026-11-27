@@ -2,6 +2,11 @@ install
 log
 src/cg/cg/__pycache__/__init__.cpython-312.pyc
 # Byte-compiled / optimized / DLL files
+/outputs/dfs/
+/outputs/validacao_ros2/
+# Registros locais; a documentação consolidada da entrega está no README.
+/docs/etapa-*.md
+/docs/referencia-original.md
 __pycache__/
 *.py[cod]
 *$py.class

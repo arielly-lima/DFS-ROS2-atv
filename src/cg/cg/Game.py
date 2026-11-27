@@ -146,6 +146,7 @@ class Game(Node):
     def run(self):
         pygame.init()
         self.running = True
+        clock = pygame.time.Clock()
         while self.running and rclpy.ok():
             self.update()
             pygame.display.flip()
@@ -153,5 +154,8 @@ class Game(Node):
             if self.win and not self.win_handled:
                 self.win_handled = True
                 self.maze.win()
+
+            # Evita redesenho sem limite e libera tempo para a thread ROS.
+            clock.tick(60)
 
         pygame.quit()

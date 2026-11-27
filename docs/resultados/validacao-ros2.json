@@ -1,0 +1,117 @@
+{
+  "inicio": "2026-11-27T11:21:05.769843-03:00",
+  "modo": "tela_virtual",
+  "mapas": [
+    {
+      "mapa": "1.csv",
+      "resultado": "alvo_alcancado",
+      "movimentos": 124,
+      "retornos": 10,
+      "visitadas": 115,
+      "conhecidas": 292,
+      "duracao_segundos": 1.488,
+      "relatorio": "outputs/validacao_ros2/sessao-20261127-112105-769843/1/execucao-20261127-112106-497086/relatorio.json"
+    },
+    {
+      "mapa": "10.csv",
+      "resultado": "alvo_alcancado",
+      "movimentos": 730,
+      "retornos": 339,
+      "visitadas": 392,
+      "conhecidas": 841,
+      "duracao_segundos": 7.493,
+      "relatorio": "outputs/validacao_ros2/sessao-20261127-112105-769843/10/execucao-20261127-112108-980788/relatorio.json"
+    },
+    {
+      "mapa": "2.csv",
+      "resultado": "alvo_alcancado",
+      "movimentos": 142,
+      "retornos": 20,
+      "visitadas": 123,
+      "conhecidas": 299,
+      "duracao_segundos": 1.647,
+      "relatorio": "outputs/validacao_ros2/sessao-20261127-112105-769843/2/execucao-20261127-112117-460890/relatorio.json"
+    },
+    {
+      "mapa": "3.csv",
+      "resultado": "alvo_alcancado",
+      "movimentos": 398,
+      "retornos": 103,
+      "visitadas": 296,
+      "conhecidas": 669,
+      "duracao_segundos": 4.215,
+      "relatorio": "outputs/validacao_ros2/sessao-20261127-112105-769843/3/execucao-20261127-112120-087781/relatorio.json"
+    },
+    {
+      "mapa": "4.csv",
+      "resultado": "alvo_alcancado",
+      "movimentos": 144,
+      "retornos": 14,
+      "visitadas": 131,
+      "conhecidas": 339,
+      "duracao_segundos": 1.659,
+      "relatorio": "outputs/validacao_ros2/sessao-20261127-112105-769843/4/execucao-20261127-112125-288951/relatorio.json"
+    },
+    {
+      "mapa": "5.csv",
+      "resultado": "alvo_alcancado",
+      "movimentos": 324,
+      "retornos": 59,
+      "visitadas": 266,
+      "conhecidas": 614,
+      "duracao_segundos": 3.473,
+      "relatorio": "outputs/validacao_ros2/sessao-20261127-112105-769843/5/execucao-20261127-112128-715749/relatorio.json"
+    },
+    {
+      "mapa": "6.csv",
+      "resultado": "alvo_alcancado",
+      "movimentos": 612,
+      "retornos": 251,
+      "visitadas": 362,
+      "conhecidas": 800,
+      "duracao_segundos": 6.395,
+      "relatorio": "outputs/validacao_ros2/sessao-20261127-112105-769843/6/execucao-20261127-112133-280816/relatorio.json"
+    },
+    {
+      "mapa": "7.csv",
+      "resultado": "alvo_alcancado",
+      "movimentos": 640,
+      "retornos": 271,
+      "visitadas": 370,
+      "conhecidas": 812,
+      "duracao_segundos": 6.631,
+      "relatorio": "outputs/validacao_ros2/sessao-20261127-112105-769843/7/execucao-20261127-112140-881446/relatorio.json"
+    },
+    {
+      "mapa": "8.csv",
+      "resultado": "alvo_alcancado",
+      "movimentos": 496,
+      "retornos": 165,
+      "visitadas": 332,
+      "conhecidas": 749,
+      "duracao_segundos": 5.198,
+      "relatorio": "outputs/validacao_ros2/sessao-20261127-112105-769843/8/execucao-20261127-112148-353027/relatorio.json"
+    },
+    {
+      "mapa": "9.csv",
+      "resultado": "alvo_alcancado",
+      "movimentos": 422,
+      "retornos": 116,
+      "visitadas": 307,
+      "conhecidas": 698,
+      "duracao_segundos": 4.47,
+      "relatorio": "outputs/validacao_ros2/sessao-20261127-112105-769843/9/execucao-20261127-112154-691785/relatorio.json"
+    },
+    {
+      "mapa": "test.csv",
+      "resultado": "alvo_alcancado",
+      "movimentos": 379,
+      "retornos": 0,
+      "visitadas": 380,
+      "conhecidas": 493,
+      "duracao_segundos": 4.06,
+      "relatorio": "outputs/validacao_ros2/sessao-20261127-112105-769843/test/execucao-20261127-112200-054402/relatorio.json"
+    }
+  ],
+  "timeout_sem_simulador": "validado"
+}
